@@ -1,6 +1,7 @@
 - name: Track 1 · Single Model
   winners:
     - team: ControlAudio
+      affiliation: MiLM Plus, Xiaomi Inc.
       emr: '21.67'
       ifr: '62.96'
       cr: '88.09'

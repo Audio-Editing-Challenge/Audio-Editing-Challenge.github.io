@@ -16,7 +16,7 @@
         {% for winner in track.winners %}
           <tr>
             <td>{{ forloop.index }}</td>
-            <th scope="row">{{ winner.team | escape }}</th>
+            <th scope="row">{{ winner.team | escape }}{% if winner.affiliation %} ({{ winner.affiliation | escape }}){% endif %}</th>
             <td>{{ winner.emr }}%</td>
             <td>{{ winner.ifr }}%</td>
             <td>{{ winner.cr }}%</td>
