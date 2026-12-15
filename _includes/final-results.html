@@ -1,5 +1,6 @@
 <section class="final-results" id="final-results" aria-labelledby="final-results-title">
   <h2 id="final-results-title">Final Results</h2>
+  {% assign medals = "🥇,🥈,🥉" | split: "," %}
   {% for track in site.data.final_results %}
     <h3 id="final-results-track-{{ forloop.index }}">{{ track.name | escape }}</h3>
     <table class="final-results__table" aria-labelledby="final-results-track-{{ forloop.index }}">
@@ -15,8 +16,17 @@
       <tbody>
         {% for winner in track.winners %}
           <tr>
-            <td>{{ forloop.index }}</td>
-            <th scope="row">{{ winner.team | escape }}{% if winner.affiliation %} ({{ winner.affiliation | escape }}){% endif %}</th>
+            <td>
+              {% if forloop.index <= medals.size %}
+                <span role="img" aria-label="Rank {{ forloop.index }}">{{ medals[forloop.index0] }}</span>
+              {% else %}
+                {{ forloop.index }}
+              {% endif %}
+            </td>
+            <th scope="row">
+              {{ winner.team | escape }}
+              {% if winner.affiliation %}<span class="final-results__affiliation">({{ winner.affiliation | escape | replace: "@", "@<wbr>" }})</span>{% endif %}
+            </th>
             <td>{{ winner.emr }}%</td>
             <td>{{ winner.ifr }}%</td>
             <td>{{ winner.cr }}%</td>

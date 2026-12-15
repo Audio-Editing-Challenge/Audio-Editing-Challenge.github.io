@@ -10,9 +10,17 @@
 .final-results {
   margin-block: 18px 28px;
 
+  @media (max-width: 480px) {
+    &__affiliation { display: block; }
+  }
+
   &__table {
     margin-bottom: 22px;
     font-variant-numeric: tabular-nums;
+
+    thead th:not(:nth-child(2)) { width: 1%; }
+    th:first-child, td:first-child { text-align: center; }
+    td:first-child { font-size: 1.2em; }
 
     th:nth-child(n+3), td:nth-child(n+3) {
       text-align: right;
@@ -23,9 +31,19 @@
     tbody th { font-weight: 400; }
     tbody td:nth-child(3) { font-weight: 700; }
 
-    @media (max-width: 480px) {
-      font-size: .82rem;
+    @media (min-width: 601px) {
+      thead th:first-child { min-width: 3em; }
+      thead th:nth-child(n+3) { min-width: 4.5em; }
+    }
+
+    @media (max-width: 600px) {
+      font-size: clamp(.75rem, 3.6vw, .82rem);
       th, td { padding: 7px 5px; }
+      tbody th { overflow-wrap: anywhere; }
+    }
+
+    @media (max-width: 380px) {
+      th, td { padding-inline: 2px; }
     }
   }
 }

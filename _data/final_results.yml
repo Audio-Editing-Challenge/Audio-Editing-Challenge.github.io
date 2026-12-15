@@ -6,6 +6,7 @@
       ifr: '62.96'
       cr: '88.09'
     - team: Muguet
+      affiliation: ASLP@NJU
       emr: '21.13'
       ifr: '63.15'
       cr: '86.48'
@@ -16,6 +17,7 @@
 - name: Track 2 · Agent
   winners:
     - team: kanyewest
+      affiliation: Kling Audio Team
       emr: '31.40'
       ifr: '73.25'
       cr: '91.67'
@@ -24,6 +26,7 @@
       ifr: '69.78'
       cr: '92.30'
     - team: CueGrain
+      affiliation: AudioCC@SJTU
       emr: '26.73'
       ifr: '68.83'
       cr: '90.84'
