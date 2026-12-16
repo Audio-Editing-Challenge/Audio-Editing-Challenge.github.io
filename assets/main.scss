@@ -23,17 +23,18 @@
     td:first-child { font-size: 1.2em; }
 
     th:nth-child(n+3), td:nth-child(n+3) {
-      text-align: right;
+      text-align: center;
       white-space: nowrap;
     }
 
     tbody tr:nth-child(even), tbody th { background-color: transparent; }
     tbody th { font-weight: 400; }
-    tbody td:nth-child(3) { font-weight: 700; }
+    .final-results__emr { font-weight: 700; }
 
     @media (min-width: 601px) {
       thead th:first-child { min-width: 3em; }
-      thead th:nth-child(n+3) { min-width: 4.5em; }
+      thead th:nth-child(n+3) { min-width: 3.7em; }
+      th:nth-child(n+3), td:nth-child(n+3) { padding-inline: .55em; }
     }
 
     @media (max-width: 600px) {

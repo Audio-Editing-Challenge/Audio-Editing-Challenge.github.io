@@ -8,9 +8,9 @@
         <tr>
           <th scope="col">Rank</th>
           <th scope="col">Team</th>
-          <th scope="col"><abbr title="Exact Match Rate">EMR</abbr></th>
           <th scope="col"><abbr title="Instruction Following Rate">IFR</abbr></th>
           <th scope="col"><abbr title="Consistency Rate">CR</abbr></th>
+          <th scope="col"><abbr title="Exact Match Rate">EMR</abbr></th>
         </tr>
       </thead>
       <tbody>
@@ -27,9 +27,9 @@
               {{ winner.team | escape }}
               {% if winner.affiliation %}<span class="final-results__affiliation">({{ winner.affiliation | escape | replace: "@", "@<wbr>" }})</span>{% endif %}
             </th>
-            <td>{{ winner.emr }}%</td>
             <td>{{ winner.ifr }}%</td>
             <td>{{ winner.cr }}%</td>
+            <td class="final-results__emr">{{ winner.emr }}%</td>
           </tr>
         {% endfor %}
       </tbody>
